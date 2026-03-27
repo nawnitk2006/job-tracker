@@ -1,0 +1,124 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f6f8;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* FORM */
+.form-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #0056b3;
+}
+
+/* FILTERS */
+.filters {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.filters button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background: #555;
+}
+
+/* SECTION */
+.section {
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+/* JOB CARD */
+.job-card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.job-card h3 {
+  margin: 0;
+}
+
+.job-card p {
+  margin: 5px 0;
+}
+
+/* STATUS COLORS */
+.status-Applied { color: blue; }
+.status-Interview { color: orange; }
+.status-Rejected { color: red; }
+.status-Offer { color: green; }
+
+/* BUTTONS */
+.job-card button {
+  margin-right: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.job-card button:first-child {
+  background: orange;
+  color: white;
+}
+
+.job-card button:last-child {
+  background: red;
+  color: white;
+}
+
+/* UPCOMING */
+#upcoming p {
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+/* STATS */
+#stats {
+  text-align: center;
+  font-weight: bold;
+}

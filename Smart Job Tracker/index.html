@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Job Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Smart Job Tracker</h1>
+
+  <!-- FORM -->
+  <div class="form-container">
+    <h2>Add Job</h2>
+
+    <input type="text" id="company" placeholder="Company Name">
+    <input type="text" id="role" placeholder="Role">
+
+    <select id="status">
+      <option value="Applied">Applied</option>
+      <option value="Interview">Interview</option>
+      <option value="Rejected">Rejected</option>
+      <option value="Offer">Offer</option>
+    </select>
+
+    <input type="date" id="date">
+    <input type="date" id="interviewDate">
+    <input type="text" id="link" placeholder="Application Link">
+
+    <button onclick="addJob()">Add Job</button>
+  </div>
+
+  <!-- FILTER -->
+  <div class="filters">
+    <button onclick="filterJobs('All')">All</button>
+    <button onclick="filterJobs('Applied')">Applied</button>
+    <button onclick="filterJobs('Interview')">Interview</button>
+    <button onclick="filterJobs('Rejected')">Rejected</button>
+    <button onclick="filterJobs('Offer')">Offer</button>
+  </div>
+
+  <!-- STATS -->
+  <div id="stats" class="section"></div>
+
+  <!-- UPCOMING -->
+  <div class="section">
+    <h2>Upcoming Interviews</h2>
+    <div id="upcoming"></div>
+  </div>
+
+  <!-- JOB LIST -->
+  <div class="section">
+    <h2>All Applications</h2>
+    <div id="job-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
